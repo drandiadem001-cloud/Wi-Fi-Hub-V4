@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="database" path="wifi_hub.db" />
+        <include domain="file" path="datastore/wifi_hub_settings.preferences_pb" />
+        <include domain="file" path=".wh_cfg_k" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="wifi_hub.db" />
+        <include domain="file" path="datastore/wifi_hub_settings.preferences_pb" />
+        <include domain="file" path=".wh_cfg_k" />
+    </device-transfer>
+</data-extraction-rules>

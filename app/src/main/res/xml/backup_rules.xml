@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="database" path="wifi_hub.db" />
+    <include domain="file" path="datastore/wifi_hub_settings.preferences_pb" />
+    <include domain="file" path=".wh_cfg_k" />
+</full-backup-content>
